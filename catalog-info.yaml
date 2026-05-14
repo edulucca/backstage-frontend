@@ -1,0 +1,17 @@
+# catalog-info.yaml — repo myorg/backstage-frontend
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backstage-frontend
+  title: Developer Portal (UI)
+  description: A interface web do Backstage que os desenvolvedores acessam.
+  tags: [react, frontend, portal]
+  annotations:
+    github.com/project-slug: myorg/backstage-frontend
+spec:
+  type: website
+  lifecycle: production
+  owner: group:squad-devex
+  system: devex-platform
+  dependsOn:
+    - component:default/backstage-backend
